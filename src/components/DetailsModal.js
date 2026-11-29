@@ -344,7 +344,7 @@ const MealTitle = () => {
             <p title="Location" className={styles.popupLocation}>
               {meal.dpartname}
 
-              {meal?.dpname == "Robotic Kitchen" ||
+              {meal?.dpname == "Robotic Kitchen" || meal?.dpname == "Taste the Future" ||
               meal?.dpname == "Frische ausgewogene Bowls" ? (
                 <Bot size={20} className={styles.otherIcon} />
               ) : (

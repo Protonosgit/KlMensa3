@@ -56,7 +56,7 @@ export default async function MealCard({ meal, mealIndex, dayIndex, settings }) 
         <p className={styles.mealLocation} id="mealLocation" data-id={meal?.dpartname}>
           {meal?.dpartname}
 
-          {meal?.dpname == "Robotic Kitchen" || meal?.dpname == "Frische ausgewogene Bowls" ? <Bot size={20} className={styles.otherIcon} /> : ""}
+          {meal?.dpname == "Robotic Kitchen" || meal?.dpname == "Taste the Future" || meal?.dpname == "Frische ausgewogene Bowls" ? <Bot size={20} className={styles.otherIcon} /> : ""}
           {meal?.dpartname == "Salatbüfett" ? <SaladIcon size={20} className={styles.otherIcon} /> : ""}
           {meal?.dpartname == "Eintopf 1" || meal?.dpartname == "Eintopf 2" ? <SoupIcon size={20} className={styles.otherIcon} /> : ""}
           {meal?.dpartname == "Grill" ? <Flame size={20} className={styles.otherIcon} /> : ""}
