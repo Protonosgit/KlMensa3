@@ -9,8 +9,8 @@ import { decode } from "he";
 // Due to someone making frequent typos this list contains some special variants
 //
 
-const veggieIndexTags = ["Vegetarisches Menü", "Vegetarischer Bagel", "Vegetarisches Menü"];
-const veganIndexTags = ["Veganes Menü", "Veganuary Menü", "Plant-based Menü", "Plant based Menü"];
+const veggieIndexTags = ["Vegetarisches Menü", "Vegetarischer Bagel", "Vegetarisches Menü", "Vegetarisches Weihnachtsmenü"];
+const veganIndexTags = ["Veganes Menü", "Veganuary Menü", "Plant-based Menü", "Plant based Menü", "Plant-based Weihnachtsmenü"];
 const additionalConTags = ["[1]:", "[2]:", "[3]:", "1]:", "2]:", "3]:"];
 const taggedStrings = [...veggieIndexTags, ...veganIndexTags];
 
